@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Brew Haven — Small-batch coffee, roasted slow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="logo">Brew&nbsp;Haven</a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#roast">Find Your Roast</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">Roasted in small batches, every Tuesday</p>
+      <h1>Slow mornings<br>start with a<br><em>deep roast.</em></h1>
+      <p class="hero-sub">We source beans directly from three family farms, roast them a few kilos at a time, and pour them into your cup within two weeks of roasting — never longer.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">See the menu</a>
+        <a href="#roast" class="btn btn-ghost">Find your roast</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="cup-illustration" viewBox="0 0 300 300" id="heroCup">
+        <g class="steam">
+          <path class="steam-line s1" d="M110 70 C 100 55, 122 45, 112 30" />
+          <path class="steam-line s2" d="M150 70 C 140 55, 162 45, 152 30" />
+          <path class="steam-line s3" d="M190 70 C 180 55, 202 45, 192 30" />
+        </g>
+        <path class="saucer" d="M40 235 Q150 265 260 235 L250 245 Q150 272 50 245 Z" />
+        <path class="cup-body" d="M75 110 L95 220 Q150 240 205 220 L225 110 Z" />
+        <path class="cup-liquid" d="M85 120 L100 210 Q150 224 200 210 L215 120 Z" />
+        <path class="cup-handle" d="M222 135 Q260 135 260 168 Q260 200 222 198" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu" id="menu">
+    <div class="section-head">
+      <p class="eyebrow">On the counter today</p>
+      <h2>The menu</h2>
+    </div>
+
+    <div class="menu-tabs" id="menuTabs" role="tablist">
+      <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">All</button>
+      <button class="tab-btn" data-category="espresso" role="tab" aria-selected="false">Espresso</button>
+      <button class="tab-btn" data-category="pourover" role="tab" aria-selected="false">Pour Over</button>
+      <button class="tab-btn" data-category="cold" role="tab" aria-selected="false">Cold Brew</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- Espresso -->
+      <article class="menu-item" data-category="espresso">
+        <div class="menu-item-top"><h3>Classic Espresso</h3><span class="price">$3.50</span></div>
+        <p>Double shot, dense crema, gone in three sips.</p>
+      </article>
+      <article class="menu-item" data-category="espresso">
+        <div class="menu-item-top"><h3>Cortado</h3><span class="price">$4.25</span></div>
+        <p>Equal parts espresso and warm milk — no foam to hide behind.</p>
+      </article>
+      <article class="menu-item" data-category="espresso">
+        <div class="menu-item-top"><h3>Caramel Macchiato</h3><span class="price">$5.00</span></div>
+        <p>Vanilla, steamed milk, a mark of espresso, caramel on top.</p>
+      </article>
+
+      <!-- Pour Over -->
+      <article class="menu-item" data-category="pourover">
+        <div class="menu-item-top"><h3>Ethiopia Guji</h3><span class="price">$5.50</span></div>
+        <p>Bright and floral, notes of bergamot and stone fruit.</p>
+      </article>
+      <article class="menu-item" data-category="pourover">
+        <div class="menu-item-top"><h3>Colombia Huila</h3><span class="price">$5.50</span></div>
+        <p>Balanced body, brown sugar sweetness, a clean finish.</p>
+      </article>
+      <article class="menu-item" data-category="pourover">
+        <div class="menu-item-top"><h3>Sumatra Mandheling</h3><span class="price">$5.75</span></div>
+        <p>Low acidity, heavy body, earthy and full.</p>
+      </article>
+
+      <!-- Cold -->
+      <article class="menu-item" data-category="cold">
+        <div class="menu-item-top"><h3>House Cold Brew</h3><span class="price">$4.50</span></div>
+        <p>Steeped eighteen hours, smooth enough to drink black.</p>
+      </article>
+      <article class="menu-item" data-category="cold">
+        <div class="menu-item-top"><h3>Oat Milk Latte, Iced</h3><span class="price">$5.25</span></div>
+        <p>Double shot over ice, oat milk, barely sweetened.</p>
+      </article>
+      <article class="menu-item" data-category="cold">
+        <div class="menu-item-top"><h3>Affogato</h3><span class="price">$6.00</span></div>
+        <p>A shot of hot espresso poured over vanilla bean ice cream.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-content">
+      <p class="eyebrow">Since 2016</p>
+      <h2>We buy beans from people, not brokers.</h2>
+      <p>Brew Haven started as a single roaster in a garage. Ten years later it's still just one roaster — now in a proper shop — and three farms we visit every year: one in Huila, one in Guji, one in North Sumatra. We pay above market rate and roast in batches small enough that nothing sits on a shelf.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Partner farms</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="14">0</span>
+          <span class="stat-label">Days, bean to cup</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="9">0</span>
+          <span class="stat-label">Years roasting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FIND YOUR ROAST (interactive) ===== -->
+  <section class="roast-finder" id="roast">
+    <div class="section-head">
+      <p class="eyebrow">Not sure where to start?</p>
+      <h2>Find your roast</h2>
+    </div>
+
+    <div class="roast-finder-inner">
+      <div class="roast-cup-wrap" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="roast-cup">
+          <path class="rc-body" d="M40 60 L55 160 Q100 178 145 160 L160 60 Z" />
+          <path class="rc-fill" id="roastFill" d="M48 70 L60 150 Q100 164 140 150 L152 70 Z" />
+        </svg>
+      </div>
+
+      <div class="roast-controls">
+        <label for="roastSlider" class="roast-slider-label">Roast strength</label>
+        <input type="range" id="roastSlider" min="1" max="5" value="3" step="1" />
+        <div class="roast-scale">
+          <span>Light</span><span>Medium</span><span>Dark</span>
+        </div>
+
+        <div class="roast-result" id="roastResult">
+          <h3 id="roastName">Medium Roast</h3>
+          <p id="roastDesc">Balanced and rounded, with the bean's own character still in front. A safe, satisfying place to start.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews" id="reviews">
+    <div class="section-head">
+      <p class="eyebrow">From the regulars</p>
+      <h2>What people say</h2>
+    </div>
+
+    <div class="review-carousel">
+      <button class="carousel-btn prev" id="prevReview" aria-label="Previous review">&#8592;</button>
+
+      <div class="review-track-wrap">
+        <div class="review-track" id="reviewTrack">
+          <blockquote class="review-slide">
+            <p>“The Sumatra pour over converted me. I didn't think I liked coffee without a mountain of sugar in it.”</p>
+            <cite>— Priya M.</cite>
+          </blockquote>
+          <blockquote class="review-slide">
+            <p>“I asked them to explain the difference between the three origins and they actually sat down and did it. Twice.”</p>
+            <cite>— Daniel O.</cite>
+          </blockquote>
+          <blockquote class="review-slide">
+            <p>“Best cortado in the city, and I will fight anyone who disagrees.”</p>
+            <cite>— Farah K.</cite>
+          </blockquote>
+          <blockquote class="review-slide">
+            <p>“Small shop, huge attention to detail. The cold brew is dangerously drinkable.”</p>
+            <cite>— Tomas R.</cite>
+          </blockquote>
+        </div>
+      </div>
+
+      <button class="carousel-btn next" id="nextReview" aria-label="Next review">&#8594;</button>
+    </div>
+
+    <div class="review-dots" id="reviewDots"></div>
+  </section>
+
+  <!-- ===== VISIT / NEWSLETTER ===== -->
+  <section class="visit" id="visit">
+    <div class="visit-grid">
+      <div class="visit-info">
+        <p class="eyebrow">Come by</p>
+        <h2>412 Maple Street<br>Open 7am – 6pm daily</h2>
+        <p>Or let us come to you — one email a month, roast notes and nothing else.</p>
+      </div>
+
+      <form class="signup-form" id="signupForm" novalidate>
+        <div class="form-row">
+          <label for="nameInput">Name</label>
+          <input type="text" id="nameInput" placeholder="Your name" />
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-row">
+          <label for="emailInput">Email</label>
+          <input type="email" id="emailInput" placeholder="you@example.com" />
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Join the list</button>
+        <p class="form-success" id="formSuccess" hidden>You're on the list. See you Tuesday.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Brew Haven Coffee Co.</p>
+    <p class="footer-note">Built as a beginner-friendly HTML/CSS/JS project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
